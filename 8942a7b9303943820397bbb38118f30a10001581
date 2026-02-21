@@ -1,0 +1,29 @@
+java/src/main/java/agent/tools/ReadFileTool.java
+  b503d77a5b162d55 5
+java/src/main/java/agent/tools/RunCommandTool.java
+  b503d77a5b162d55 5
+java/src/main/java/agent/Agent.java
+  b503d77a5b162d55 171
+java/src/main/java/agent/tools/WriteFileTool.java
+  b503d77a5b162d55 5,29-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.4",
+  "base_commit_sha": "8942a7b9303943820397bbb38118f30a10001581",
+  "prompts": {
+    "b503d77a5b162d55": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "fe1a1cd0-2e7a-4312-bf18-2de41c118889",
+        "model": "default"
+      },
+      "human_author": "Surendra Singh <surendrasingh9426@gmail.com>",
+      "messages": [],
+      "total_additions": 6,
+      "total_deletions": 15,
+      "accepted_lines": 6,
+      "overriden_lines": 0
+    }
+  }
+}
