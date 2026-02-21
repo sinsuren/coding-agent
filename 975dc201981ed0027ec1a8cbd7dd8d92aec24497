@@ -1,0 +1,113 @@
+typescript/package.json
+  b503d77a5b162d55 1-19
+java/src/main/java/agent/tools/RunCommandTool.java
+  b503d77a5b162d55 1-33
+go/cmd/testagent/main.go
+  b503d77a5b162d55 1-127
+java/testing/sample/sample.md
+  b503d77a5b162d55 1-67
+typescript/testing/sample/sample.md
+  b503d77a5b162d55 1-67
+java/src/main/java/agent/tools/ReadFileTool.java
+  b503d77a5b162d55 1-37
+java/src/main/java/agent/ToolParsing.java
+  b503d77a5b162d55 1-20
+java/pom.xml
+  b503d77a5b162d55 1-87
+python/testing/sample/test_solution.py
+  b503d77a5b162d55 1-219
+python/testing/test_openai.py
+  b503d77a5b162d55 1-24
+python/testing/sample/sample.md
+  b503d77a5b162d55 1-68
+java/testing/TestAgent.java
+  b503d77a5b162d55 1-109
+go/cmd/testcommand/main.go
+  b503d77a5b162d55 1-18
+go/agent/agent.go
+  b503d77a5b162d55 1-57
+java/src/main/java/agent/ToolRegistry.java
+  b503d77a5b162d55 1-66
+python/pyproject.toml
+  b503d77a5b162d55 1-17
+python/testing/test_agent.py
+  b503d77a5b162d55 1-86
+typescript/.gitignore
+  b503d77a5b162d55 1
+typescript/testing/sample/test_solution.ts
+  b503d77a5b162d55 1-220
+java/testing/TestOpenAI.java
+  b503d77a5b162d55 1-24
+python/requirements.txt
+  b503d77a5b162d55 1-3
+java/src/main/java/agent/ToolContext.java
+  b503d77a5b162d55 1-38
+go/testing/sample/test_solution.go
+  b503d77a5b162d55 1-208
+python/agent/__init__.py
+  b503d77a5b162d55 1-3
+java/src/main/java/agent/Tool.java
+  b503d77a5b162d55 1-28
+typescript/testing/test-agent.ts
+  b503d77a5b162d55 1-91
+python/agent/agent.py
+  b503d77a5b162d55 1-49
+go/cmd/testopenai/main.go
+  b503d77a5b162d55 1-23
+java/src/main/java/agent/tools/WriteFileTool.java
+  b503d77a5b162d55 1-43
+java/src/main/java/agent/Agent.java
+  b503d77a5b162d55 1-230
+typescript/testing/test_openai.ts
+  b503d77a5b162d55 1-12
+python/testing/test_command.py
+  b503d77a5b162d55 1-19
+typescript/testing/test_command.ts
+  b503d77a5b162d55 1-9
+go/agent/openai.go
+  b503d77a5b162d55 1-129
+java/src/main/java/agent/OpenAI.java
+  b503d77a5b162d55 1-117
+java/testing/TestCommand.java
+  b503d77a5b162d55 1-14
+python/agent/openai.py
+  b503d77a5b162d55 1-34
+go/go.mod
+  b503d77a5b162d55 1-3
+typescript/agent/agent.ts
+  b503d77a5b162d55 1-47
+java/src/main/java/agent/ToolResult.java
+  b503d77a5b162d55 1-58
+typescript/agent/openai.ts
+  b503d77a5b162d55 1-34
+typescript/package-lock.json
+  b503d77a5b162d55 1-615
+java/.gitignore
+  b503d77a5b162d55 1-6
+java/testing/sample/test_solution.ts
+  b503d77a5b162d55 1-220
+python/README.md
+  b503d77a5b162d55 1-56
+go/testing/sample/sample.md
+  b503d77a5b162d55 1-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.4",
+  "base_commit_sha": "975dc201981ed0027ec1a8cbd7dd8d92aec24497",
+  "prompts": {
+    "b503d77a5b162d55": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "fe1a1cd0-2e7a-4312-bf18-2de41c118889",
+        "model": "default"
+      },
+      "human_author": "Surendra Singh <surendrasingh9426@gmail.com>",
+      "messages": [],
+      "total_additions": 3548,
+      "total_deletions": 26,
+      "accepted_lines": 3522,
+      "overriden_lines": 0
+    }
+  }
+}
