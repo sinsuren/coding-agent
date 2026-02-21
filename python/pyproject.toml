@@ -1,0 +1,17 @@
+[project]
+name = "build_coding_agent_interview"
+version = "1.0.0"
+description = "Coding agent interview project"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = []
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+
