@@ -2,9 +2,9 @@ package agent.tools;
 
 import agent.Tool;
 import agent.ToolContext;
+import agent.ToolParsing;
 import agent.ToolResult;
 
-import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 public final class WriteFileTool implements Tool {
@@ -26,8 +26,8 @@ public final class WriteFileTool implements Tool {
 
   @Override
   public String execute(ToolContext context, String targetDir, String block) {
-    String path = extractOneTag(PATH_PATTERN, block);
-    String content = extractOneTag(CONTENT_PATTERN, block);
+    String path = ToolParsing.extractTag(PATH_PATTERN, block);
+    String content = ToolParsing.extractTag(CONTENT_PATTERN, block);
     if (path == null) {
       return "error: write_file requires <path>...</path>";
     }
@@ -40,10 +40,5 @@ public final class WriteFileTool implements Tool {
       return "error: " + tr.getStderr();
     }
     return "ok: " + tr.getStdout();
-  }
-
-  private static String extractOneTag(Pattern p, String block) {
-    Matcher m = p.matcher(block);
-    return m.find() ? m.group(1).trim() : null;
   }
 }

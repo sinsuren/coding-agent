@@ -10,7 +10,6 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 /**
@@ -168,13 +167,8 @@ public class Agent implements ToolContext {
         + "When the task is complete, reply with a short summary and do NOT include any " + TOOL_CALL_START + " block.";
   }
 
-  private static String extractOneTag(Pattern p, String block) {
-    Matcher m = p.matcher(block);
-    return m.find() ? m.group(1).trim() : null;
-  }
-
   private String executeToolCall(String targetDir, String block) {
-    String toolName = extractOneTag(TOOL_PATTERN, block);
+    String toolName = ToolParsing.extractTag(TOOL_PATTERN, block);
     if (toolName == null) {
       return "error: no <tool> tag in tool_call block";
     }

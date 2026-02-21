@@ -2,6 +2,7 @@ package agent.tools;
 
 import agent.Tool;
 import agent.ToolContext;
+import agent.ToolParsing;
 import agent.ToolResult;
 
 import java.util.regex.Pattern;
